@@ -1,0 +1,1 @@
+Solved Issue 213, removed the about us contact and feedback from header and footer. Replaced discipline in all the pages.
